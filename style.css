@@ -1,0 +1,43 @@
+body {
+    background-color: #ccc;
+}
+
+.header {
+    display: inline-block;
+    padding: 10px;
+    position: absolute;
+    text-align: center;
+    top: 45%;
+
+    color: #8e4977;
+
+}
+
+.clear {
+    clear: both;
+}
+
+.sections {
+    float: right;
+    color: #df7ebf;
+    padding: 30px;
+    width: 45%;
+    text-align: center;
+}
+
+.logo {
+    display: inline-block;
+    color: #8e4977;
+}
+
+.sections a {
+    padding-inline: 20px;
+}
+
+.h {
+    text-align: center;
+    position: absolute;
+    top: 50%;
+    left: 45%;
+    color: #8e4977;
+}
